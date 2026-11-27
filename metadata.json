@@ -1,0 +1,6 @@
+{
+  "name": "TXON Web Dev Task Studio",
+  "description": "Interactive workspace and standalone HTML, CSS, and JavaScript code generator for all four TXON Level-01 Web Development internship tasks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
